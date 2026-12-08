@@ -1,0 +1,86 @@
+{
+ "duration_s": 64.432,
+ "flash": [
+  159,
+  163
+ ],
+ "fps": 30,
+ "note": "1 hook golden: station streaks in fire over Esperance street, officer raises ticket; 2 setting: Saturn V launch, crowd watches (flash at 159); 3 three crews aboard: astronauts float by station over Earth; 4 launch damage tears shield+wing, parasol opens and saves it; 5 last crew leaves, boosted higher, shuttle approaches in hope; 6 shuttle delayed, sun puffs atmosphere, station sinks; 7 drag analogy: toy boat + hand trailing in pool water, ripples; 8 luckily/unluckily: control room tilt vs only a nudge; 9 aimed over Indian Ocean: globe, trajectory arc, station descends; 10 held together, burst apart in fire over Western Australia golden; 11 sonic booms, glowing chunks land across outback golden; 12 debris trail to horizon, nobody hurt, relief; 13 Esperance ticket ceremony: officer hands NASA the fine; 14 never paid deadpan, radio host + listeners coins pay it; 15 museum finale golden: debris tank on pedestal, confetti, bill settled",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 159
+  },
+  {
+   "id": 2,
+   "a": 159,
+   "b": 305
+  },
+  {
+   "id": 3,
+   "a": 305,
+   "b": 425
+  },
+  {
+   "id": 4,
+   "a": 425,
+   "b": 552
+  },
+  {
+   "id": 5,
+   "a": 552,
+   "b": 694
+  },
+  {
+   "id": 6,
+   "a": 694,
+   "b": 809
+  },
+  {
+   "id": 7,
+   "a": 809,
+   "b": 948
+  },
+  {
+   "id": 8,
+   "a": 948,
+   "b": 1069
+  },
+  {
+   "id": 9,
+   "a": 1069,
+   "b": 1185
+  },
+  {
+   "id": 10,
+   "a": 1185,
+   "b": 1304
+  },
+  {
+   "id": 11,
+   "a": 1304,
+   "b": 1416
+  },
+  {
+   "id": 12,
+   "a": 1416,
+   "b": 1534
+  },
+  {
+   "id": 13,
+   "a": 1534,
+   "b": 1647
+  },
+  {
+   "id": 14,
+   "a": 1647,
+   "b": 1791
+  },
+  {
+   "id": 15,
+   "a": 1791,
+   "b": 1933
+  }
+ ]
+}

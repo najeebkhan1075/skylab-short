@@ -1,0 +1,126 @@
+{
+ "full_duration": 64.431583,
+ "sentence_sum_raw": 72.018749,
+ "scale": 0.8946501278437925,
+ "sentences": [
+  {
+   "sentence": "A seventy-seven-ton space station fell on Australia, and a small town fined NASA four hundred dollars for littering.",
+   "start": 0.0,
+   "end": 5.29,
+   "duration": 5.29,
+   "words": 18
+  },
+  {
+   "sentence": "In May nineteen seventy-three, America launched Skylab, its first space station, on the last Saturn Five.",
+   "start": 5.29,
+   "end": 10.183,
+   "duration": 4.893,
+   "words": 16
+  },
+  {
+   "sentence": "Three crews of three lived and worked aboard, for up to eighty-four days at a time.",
+   "start": 10.183,
+   "end": 14.174,
+   "duration": 3.991,
+   "words": 16
+  },
+  {
+   "sentence": "Launch damage ripped away its shield and one solar wing, so the first crew saved it with a parasol.",
+   "start": 14.174,
+   "end": 18.404,
+   "duration": 4.23,
+   "words": 19
+  },
+  {
+   "sentence": "When the last crew left in nineteen seventy-four, they boosted it higher, hoping the Space Shuttle would rescue it.",
+   "start": 18.404,
+   "end": 23.137,
+   "duration": 4.733,
+   "words": 19
+  },
+  {
+   "sentence": "But the shuttle was delayed, and stronger solar activity puffed up Earth's upper atmosphere.",
+   "start": 23.137,
+   "end": 26.969,
+   "duration": 3.832,
+   "words": 14
+  },
+  {
+   "sentence": "That thin air dragged on Skylab, like a hand trailing in water, slowing it lap after lap.",
+   "start": 26.969,
+   "end": 31.597,
+   "duration": 4.627,
+   "words": 17
+  },
+  {
+   "sentence": "Luckily, controllers could still tilt it.",
+   "start": 31.597,
+   "end": 33.467,
+   "duration": 1.871,
+   "words": 6
+  },
+  {
+   "sentence": "Unluckily, they could only nudge where it fell.",
+   "start": 33.467,
+   "end": 35.63,
+   "duration": 2.162,
+   "words": 8
+  },
+  {
+   "sentence": "On July eleventh, nineteen seventy-nine, they aimed its breakup over the Indian Ocean.",
+   "start": 35.63,
+   "end": 39.515,
+   "duration": 3.885,
+   "words": 13
+  },
+  {
+   "sentence": "It held together longer than expected, then burst apart in fire over Western Australia.",
+   "start": 39.515,
+   "end": 43.48,
+   "duration": 3.965,
+   "words": 14
+  },
+  {
+   "sentence": "Sonic booms rattled towns, and glowing chunks scattered across the outback.",
+   "start": 43.48,
+   "end": 47.206,
+   "duration": 3.726,
+   "words": 11
+  },
+  {
+   "sentence": "The debris trail stretched two thousand four hundred fifty miles, yet nobody was hurt.",
+   "start": 47.206,
+   "end": 51.117,
+   "duration": 3.912,
+   "words": 14
+  },
+  {
+   "sentence": "So the Shire of Esperance handed NASA a four-hundred-dollar ticket for littering.",
+   "start": 51.117,
+   "end": 54.897,
+   "duration": 3.779,
+   "words": 12
+  },
+  {
+   "sentence": "NASA never paid.",
+   "start": 54.897,
+   "end": 56.29,
+   "duration": 1.393,
+   "words": 3
+  },
+  {
+   "sentence": "Thirty years later, a California radio host's listeners paid it for them.",
+   "start": 56.29,
+   "end": 59.698,
+   "duration": 3.408,
+   "words": 12
+  },
+  {
+   "sentence": "America's first home in space became history's grandest litter, and somebody finally settled the bill.",
+   "start": 59.698,
+   "end": 64.432,
+   "duration": 4.733,
+   "words": 15
+  }
+ ]
+}
